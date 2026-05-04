@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Data analytics projects and case studies showcasing business intelligence solutions.">
+  <title>Projects | DataVision</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+          </svg>
+        </div>
+        <span>DataVision</span>
+      </a>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main">
+    <!-- Page Header -->
+    <header class="page-header">
+      <h1>Project <span class="gradient-text">Portfolio</span></h1>
+      <p>Explore my data analytics projects showcasing business intelligence, visualization, and analytical solutions.</p>
+    </header>
+
+    <!-- Filters -->
+    <div class="filters-bar">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="sales">Sales Analytics</button>
+        <button class="filter-btn" data-filter="customer">Customer Analytics</button>
+        <button class="filter-btn" data-filter="operations">Operations</button>
+        <button class="filter-btn" data-filter="finance">Finance</button>
+      </div>
+      <div class="search-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+        <input type="text" placeholder="Search projects...">
+      </div>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid">
+      <article class="project-card" data-category="sales">
+        <div class="project-badge">Sales Analytics</div>
+        <h3>E-Commerce Revenue Optimization</h3>
+        <p>Analyzed 500K+ transactions to identify revenue leakage points and optimize pricing strategies, resulting in a 23% revenue increase.</p>
+        <div class="project-tags">
+          <span class="tag">SQL</span>
+          <span class="tag">Power BI</span>
+          <span class="tag">Python</span>
+        </div>
+        <div class="project-stats">
+          <div class="stat">
+            <span class="stat-value">500K+</span>
+            <span class="stat-label">Records</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">23%</span>
+            <span class="stat-label">Revenue Lift</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="customer">
+        <div class="project-badge">Customer Analytics</div>
+        <h3>Customer Churn Prediction Model</h3>
+        <p>Built a predictive model achieving 87% accuracy in identifying at-risk customers, enabling proactive retention strategies.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Scikit-learn</span>
+          <span class="tag">Tableau</span>
+        </div>
+        <div class="project-stats">
+          <div class="stat">
+            <span class="stat-value">87%</span>
+            <span class="stat-label">Accuracy</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">15%</span>
+            <span class="stat-label">Churn Reduction</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="operations">
+        <div class="project-badge">Operations</div>
+        <h3>Supply Chain Dashboard</h3>
+        <p>Created real-time monitoring dashboard tracking inventory levels, logistics performance, and supplier metrics across 12 warehouses.</p>
+        <div class="project-tags">
+          <span class="tag">Power BI</span>
+          <span class="tag">DAX</span>
+          <span class="tag">Azure</span>
+        </div>
+        <div class="project-stats">
+          <div class="stat">
+            <span class="stat-value">12</span>
+            <span class="stat-label">Warehouses</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">30%</span>
+            <span class="stat-label">Efficiency Gain</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="finance">
+        <div class="project-badge">Finance</div>
+        <h3>Financial Forecasting System</h3>
+        <p>Developed automated forecasting models for revenue and expense predictions, improving budget accuracy by 40%.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Excel</span>
+          <span class="tag">Power BI</span>
+        </div>
+        <div class="project-stats">
+          <div class="stat">
+            <span class="stat-value">40%</span>
+            <span class="stat-label">Accuracy Improvement</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">$2M</span>
+            <span class="stat-label">Cost Savings</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="customer">
+        <div class="project-badge">Customer Analytics</div>
+        <h3>Customer Segmentation Analysis</h3>
+        <p>Implemented RFM analysis and clustering to segment 200K+ customers, enabling personalized marketing campaigns.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">K-Means</span>
+          <span class="tag">Tableau</span>
+        </div>
+        <div class="project-stats">
+          <div class="stat">
+            <span class="stat-value">200K+</span>
+            <span class="stat-label">Customers</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">35%</span>
+            <span class="stat-label">Campaign ROI</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="sales">
+        <div class="project-badge">Sales Analytics</div>
+        <h3>Sales Performance Dashboard</h3>
+        <p>Built comprehensive sales dashboard tracking KPIs, regional performance, and sales rep productivity across 5 regions.</p>
+        <div class="project-tags">
+          <span class="tag">Power BI</span>
+          <span class="tag">SQL</span>
+          <span class="tag">DAX</span>
+        </div>
+        <div class="project-stats">
+          <div class="stat">
+            <span class="stat-value">5</span>
+            <span class="stat-label">Regions</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">18%</span>
+            <span class="stat-label">Sales Growth</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="operations">
+        <div class="project-badge">Operations</div>
+        <h3>Quality Control Analytics</h3>
+        <p>Analyzed manufacturing data to identify defect patterns and root causes, reducing defect rate by 45%.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Statistical Analysis</span>
+          <span class="tag">Power BI</span>
+        </div>
+        <div class="project-stats">
+          <div class="stat">
+            <span class="stat-value">45%</span>
+            <span class="stat-label">Defect Reduction</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">$500K</span>
+            <span class="stat-label">Annual Savings</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="finance">
+        <div class="project-badge">Finance</div>
+        <h3>Expense Analytics Platform</h3>
+        <p>Developed automated expense tracking and analysis system, identifying cost-saving opportunities across departments.</p>
+        <div class="project-tags">
+          <span class="tag">SQL</span>
+          <span class="tag">Python</span>
+          <span class="tag">Tableau</span>
+        </div>
+        <div class="project-stats">
+          <div class="stat">
+            <span class="stat-value">$1.2M</span>
+            <span class="stat-label">Costs Analyzed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">12%</span>
+            <span class="stat-label">Cost Reduction</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="sales">
+        <div class="project-badge">Sales Analytics</div>
+        <h3>Market Basket Analysis</h3>
+        <p>Applied association rule mining to discover product affinities, informing cross-sell strategies and store layouts.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Apriori</span>
+          <span class="tag">Power BI</span>
+        </div>
+        <div class="project-stats">
+          <div class="stat">
+            <span class="stat-value">1M+</span>
+            <span class="stat-label">Transactions</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">22%</span>
+            <span class="stat-label">Cross-sell Lift</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- CTA -->
+    <section class="cta-section" style="margin-top: 3rem;">
+      <div class="cta-content">
+        <h2>Have a Project in Mind?</h2>
+        <p>Let&apos;s discuss how I can help turn your data into actionable insights.</p>
+        <div class="cta-buttons">
+          <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+          <a href="resume.html" class="btn btn-secondary">View My Resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 DataVision. Crafting insights from data.</p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:hello@datavision.dev">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

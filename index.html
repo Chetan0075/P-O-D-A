@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Data Analyst portfolio showcasing business intelligence, data visualization, and analytical projects.">
+  <meta name="keywords" content="Data Analyst, Business Intelligence, Power BI, SQL, Python, Data Visualization">
+  <meta name="theme-color" content="#6366f1">
+  <title>DataVision | Data Analyst Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+          </svg>
+        </div>
+        <span>DataVision</span>
+      </a>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Dashboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-badge">
+        <span class="status-dot"></span>
+        <span>Available for opportunities</span>
+      </div>
+      <h1 class="hero-title">Data Analyst <span class="gradient-text">Command Center</span></h1>
+      <p class="hero-subtitle">Transforming raw data into actionable insights. Explore my analytics dashboard to see real-time metrics, project highlights, and technical proficiency.</p>
+    </section>
+
+    <!-- KPI Cards -->
+    <section class="kpi-section">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-header">
+            <span class="kpi-label">Total Projects</span>
+            <div class="kpi-icon blue">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+          </div>
+          <div class="kpi-value">24</div>
+          <div class="kpi-change positive">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+              <polyline points="17 6 23 6 23 12"></polyline>
+            </svg>
+            <span>+12% from last quarter</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-header">
+            <span class="kpi-label">Datasets Analyzed</span>
+            <div class="kpi-icon green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+          </div>
+          <div class="kpi-value">1.2M+</div>
+          <div class="kpi-change positive">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+              <polyline points="17 6 23 6 23 12"></polyline>
+            </svg>
+            <span>+28% data processing</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-header">
+            <span class="kpi-label">Tools Mastered</span>
+            <div class="kpi-icon purple">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+          </div>
+          <div class="kpi-value">15+</div>
+          <div class="kpi-change neutral">
+            <span>SQL, Python, Power BI, Tableau</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-header">
+            <span class="kpi-label">Years Experience</span>
+            <div class="kpi-icon orange">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="kpi-value">5+</div>
+          <div class="kpi-change positive">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+              <polyline points="17 6 23 6 23 12"></polyline>
+            </svg>
+            <span>Continuous learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Charts Section -->
+    <section class="charts-section">
+      <div class="charts-grid">
+        <div class="chart-card large">
+          <div class="chart-header">
+            <h3>Project Timeline</h3>
+            <p>Monthly project completion rate</p>
+          </div>
+          <div class="chart-container">
+            <canvas id="projectTimelineChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3>Insights Generated</h3>
+            <p>Key findings per project</p>
+          </div>
+          <div class="chart-container">
+            <canvas id="insightsChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3>Technical Proficiency</h3>
+            <p>Skill level breakdown</p>
+          </div>
+          <div class="skills-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>SQL</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="width: 95%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>Python</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="width: 88%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>Power BI</span>
+                <span>92%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="width: 92%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>Tableau</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="width: 85%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>Excel</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="width: 90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3>Work Distribution</h3>
+            <p>Time allocation by category</p>
+          </div>
+          <div class="chart-container doughnut">
+            <canvas id="workDistributionChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="projects-section">
+      <div class="section-header">
+        <h2>Featured Case Studies</h2>
+        <a href="projects.html" class="view-all-link">
+          View all projects
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-badge">Sales Analytics</div>
+          <h3>E-Commerce Revenue Optimization</h3>
+          <p>Analyzed 500K+ transactions to identify revenue leakage points, resulting in 23% revenue increase through targeted recommendations.</p>
+          <div class="project-tags">
+            <span class="tag">SQL</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">Python</span>
+          </div>
+          <div class="project-stats">
+            <div class="stat">
+              <span class="stat-value">500K+</span>
+              <span class="stat-label">Records</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">23%</span>
+              <span class="stat-label">Revenue Lift</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-badge">Customer Analytics</div>
+          <h3>Customer Churn Prediction Model</h3>
+          <p>Built predictive model achieving 87% accuracy in identifying at-risk customers, enabling proactive retention strategies.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">Tableau</span>
+          </div>
+          <div class="project-stats">
+            <div class="stat">
+              <span class="stat-value">87%</span>
+              <span class="stat-label">Accuracy</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">15%</span>
+              <span class="stat-label">Churn Reduction</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-badge">Operations</div>
+          <h3>Supply Chain Dashboard</h3>
+          <p>Created real-time monitoring dashboard tracking inventory, logistics, and supplier performance across 12 warehouses.</p>
+          <div class="project-tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">DAX</span>
+            <span class="tag">Azure</span>
+          </div>
+          <div class="project-stats">
+            <div class="stat">
+              <span class="stat-value">12</span>
+              <span class="stat-label">Warehouses</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">30%</span>
+              <span class="stat-label">Efficiency Gain</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Recent Insights -->
+    <section class="insights-section">
+      <div class="section-header">
+        <h2>Recent Insights</h2>
+        <a href="blog.html" class="view-all-link">
+          Read all articles
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+      <div class="insights-grid">
+        <article class="insight-card">
+          <div class="insight-meta">
+            <span class="insight-category">Tutorial</span>
+            <span class="insight-date">May 2, 2026</span>
+          </div>
+          <h3>Advanced DAX Patterns for Time Intelligence</h3>
+          <p>Deep dive into complex DAX calculations for year-over-year comparisons, rolling averages, and dynamic date filtering.</p>
+          <a href="#" class="insight-link">Read more</a>
+        </article>
+
+        <article class="insight-card">
+          <div class="insight-meta">
+            <span class="insight-category">Best Practices</span>
+            <span class="insight-date">Apr 28, 2026</span>
+          </div>
+          <h3>Building Scalable Data Pipelines with Python</h3>
+          <p>Learn how to design ETL processes that handle growing data volumes while maintaining performance and reliability.</p>
+          <a href="#" class="insight-link">Read more</a>
+        </article>
+
+        <article class="insight-card">
+          <div class="insight-meta">
+            <span class="insight-category">Case Study</span>
+            <span class="insight-date">Apr 15, 2026</span>
+          </div>
+          <h3>From Raw Data to Executive Dashboard</h3>
+          <p>Step-by-step walkthrough of transforming messy sales data into an interactive dashboard that drives decisions.</p>
+          <a href="#" class="insight-link">Read more</a>
+        </article>
+
+        <article class="insight-card">
+          <div class="insight-meta">
+            <span class="insight-category">Analysis</span>
+            <span class="insight-date">Apr 5, 2026</span>
+          </div>
+          <h3>The Power of Statistical Storytelling</h3>
+          <p>How to combine statistical rigor with compelling narratives to communicate insights that resonate with stakeholders.</p>
+          <a href="#" class="insight-link">Read more</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="cta-content">
+        <h2>Ready to Transform Your Data?</h2>
+        <p>Let&apos;s discuss how data-driven insights can accelerate your business goals.</p>
+        <div class="cta-buttons">
+          <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+          <a href="resume.html" class="btn btn-secondary">View Resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 DataVision. Crafting insights from data.</p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:hello@datavision.dev">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

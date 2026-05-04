@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Data analytics blog with tutorials, insights, and best practices.">
+  <title>Blog | DataVision</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+          </svg>
+        </div>
+        <span>DataVision</span>
+      </a>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main">
+    <!-- Page Header -->
+    <header class="page-header">
+      <h1>Data <span class="gradient-text">Insights</span></h1>
+      <p>Thoughts, tutorials, and best practices on data analytics, visualization, and business intelligence.</p>
+    </header>
+
+    <!-- Featured Post -->
+    <article class="featured-post">
+      <span class="featured-badge">Featured</span>
+      <h2>The Complete Guide to Building Executive Dashboards</h2>
+      <p>Learn how to design and build dashboards that executives actually use. This comprehensive guide covers everything from stakeholder interviews to choosing the right KPIs and visualization types for maximum impact.</p>
+      <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+        <span class="blog-category">Tutorial</span>
+        <span class="blog-date">May 1, 2026</span>
+        <span style="font-size: 0.75rem; color: var(--muted-foreground);">12 min read</span>
+      </div>
+      <a href="#" class="btn btn-primary" style="display: inline-flex;">Read Article</a>
+    </article>
+
+    <!-- Filters -->
+    <div class="filters-bar">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Posts</button>
+        <button class="filter-btn" data-filter="tutorial">Tutorials</button>
+        <button class="filter-btn" data-filter="best-practices">Best Practices</button>
+        <button class="filter-btn" data-filter="case-study">Case Studies</button>
+        <button class="filter-btn" data-filter="tools">Tools</button>
+      </div>
+      <div class="search-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+        <input type="text" placeholder="Search articles...">
+      </div>
+    </div>
+
+    <!-- Blog Grid -->
+    <div class="blog-grid">
+      <article class="blog-card">
+        <div class="blog-meta">
+          <span class="blog-category">Tutorial</span>
+          <span class="blog-date">May 2, 2026</span>
+        </div>
+        <h3>Advanced DAX Patterns for Time Intelligence</h3>
+        <p>Deep dive into complex DAX calculations for year-over-year comparisons, rolling averages, and dynamic date filtering in Power BI.</p>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-meta">
+          <span class="blog-category">Best Practices</span>
+          <span class="blog-date">Apr 28, 2026</span>
+        </div>
+        <h3>Building Scalable Data Pipelines with Python</h3>
+        <p>Learn how to design ETL processes that handle growing data volumes while maintaining performance and reliability.</p>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-meta">
+          <span class="blog-category">Case Study</span>
+          <span class="blog-date">Apr 15, 2026</span>
+        </div>
+        <h3>From Raw Data to Executive Dashboard</h3>
+        <p>Step-by-step walkthrough of transforming messy sales data into an interactive dashboard that drives decisions.</p>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-meta">
+          <span class="blog-category">Tools</span>
+          <span class="blog-date">Apr 10, 2026</span>
+        </div>
+        <h3>Power BI vs Tableau: A 2026 Comparison</h3>
+        <p>An objective comparison of the two leading BI tools, including features, pricing, and use cases.</p>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-meta">
+          <span class="blog-category">Tutorial</span>
+          <span class="blog-date">Apr 5, 2026</span>
+        </div>
+        <h3>SQL Window Functions Explained</h3>
+        <p>Master window functions with practical examples for ranking, running totals, and moving averages.</p>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-meta">
+          <span class="blog-category">Best Practices</span>
+          <span class="blog-date">Mar 28, 2026</span>
+        </div>
+        <h3>The Power of Statistical Storytelling</h3>
+        <p>How to combine statistical rigor with compelling narratives to communicate insights that resonate.</p>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-meta">
+          <span class="blog-category">Case Study</span>
+          <span class="blog-date">Mar 20, 2026</span>
+        </div>
+        <h3>Predicting Customer Churn: A Machine Learning Approach</h3>
+        <p>How I built a churn prediction model that helped reduce customer attrition by 15%.</p>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-meta">
+          <span class="blog-category">Tools</span>
+          <span class="blog-date">Mar 15, 2026</span>
+        </div>
+        <h3>Getting Started with dbt for Data Transformation</h3>
+        <p>A beginner-friendly introduction to dbt and how it can revolutionize your analytics workflow.</p>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-meta">
+          <span class="blog-category">Tutorial</span>
+          <span class="blog-date">Mar 8, 2026</span>
+        </div>
+        <h3>Python Pandas: 10 Time-Saving Tips</h3>
+        <p>Boost your productivity with these essential Pandas tips and tricks for data manipulation.</p>
+      </article>
+    </div>
+
+    <!-- Newsletter CTA -->
+    <section class="cta-section" style="margin-top: 3rem;">
+      <div class="cta-content">
+        <h2>Stay Updated</h2>
+        <p>Subscribe to receive new articles, tutorials, and data analytics tips directly in your inbox.</p>
+        <form style="display: flex; gap: 0.75rem; max-width: 400px; margin: 0 auto;">
+          <input type="email" placeholder="Enter your email" style="flex: 1; padding: 0.75rem 1rem; border: none; border-radius: var(--radius); font-size: 0.875rem;">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 DataVision. Crafting insights from data.</p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:hello@datavision.dev">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "datavision-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve -l 3000",
+    "build": "echo 'Static HTML - no build required'",
+    "start": "npx serve -l 3000"
+  },
+  "devDependencies": {}
+}
